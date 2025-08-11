@@ -1,0 +1,12 @@
+[package]
+name = "minicamera"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+clap = { version = "4.0", features = ["derive"] }
+rusb = { version = "0.9", features = ["vendored"] }
+anyhow = "1.0"
+log = "0.4"
+env_logger = "0.10"
+jpeg-encoder = "0.6.1"
